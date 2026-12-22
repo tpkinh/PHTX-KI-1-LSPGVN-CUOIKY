@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Lịch Sử Việt Nam — Câu 4.1: Kháng Chiến Chống Pháp &amp; Trách Nhiệm Nhà Nguyễn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050816;
+      --bg-card: rgba(13, 19, 42, 0.74);
+      --bg-card-hover: rgba(20, 29, 61, 0.88);
+      --border: rgba(148, 163, 255, 0.22);
+      --border-glow: rgba(99, 179, 255, 0.55);
+      --text-main: #eef2ff;
+      --text-muted: #a5b4cf;
+      --accent-cyan: #38bdf8;
+      --accent-violet: #a78bfa;
+      --accent-gold: #fbbf24;
+      --accent-emerald: #34d399;
+      --accent-rose: #fb7185;
+      --radius: 16px;
+      --shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.72;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Cosmic Nebula & Starfield Background */
+    #cosmos-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -3;
+      pointer-events: none;
+    }
+
+    .nebula-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 60% 45% at 15% 15%, rgba(88, 28, 135, 0.35), transparent 70%),
+        radial-gradient(ellipse 50% 45% at 85% 25%, rgba(14, 116, 144, 0.28), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 50% 90%, rgba(49, 46, 129, 0.34), transparent 75%),
+        radial-gradient(circle at 75% 75%, rgba(217, 119, 6, 0.12), transparent 55%);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 18px 80px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    .hero {
+      text-align: center;
+      padding: 36px 24px 28px;
+      background: linear-gradient(145deg, rgba(17, 24, 54, 0.82), rgba(30, 20, 62, 0.68));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-cyan), var(--accent-gold), var(--accent-violet), transparent);
+    }
+
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.55rem, 3.4vw, 2.45rem);
+      line-height: 1.25;
+      background: linear-gradient(90deg, #ffffff 0%, #bae6fd 48%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .meta-chip {
+      font-size: 0.84rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      color: #e0f2fe;
+    }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 24px;
+      position: sticky;
+      top: 12px;
+      z-index: 20;
+      padding: 10px;
+      border-radius: 18px;
+      background: rgba(7, 11, 28, 0.84);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .tab-btn {
+      border: 1px solid rgba(148, 163, 255, 0.2);
+      background: rgba(30, 41, 82, 0.45);
+      color: var(--text-muted);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .tab-btn:hover {
+      color: #fff;
+      border-color: var(--accent-cyan);
+      transform: translateY(-1px);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(167, 139, 250, 0.32));
+      color: #fff;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+    }
+
+    /* Sections */
+    .tab-panel {
+      display: none;
+      animation: fadeUp 0.35s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Glass Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill-time {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: #bae6fd;
+    }
+
+    .pill-gold {
+      background: rgba(251, 191, 36, 0.16);
+      border-color: rgba(251, 191, 36, 0.4);
+      color: #fde68a;
+    }
+
+    .pill-rose {
+      background: rgba(251, 113, 133, 0.16);
+      border-color: rgba(251, 113, 133, 0.4);
+      color: #fecdd3;
+    }
+
+    /* Study Toolbar */
+    .study-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      background: rgba(15, 23, 52, 0.82);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(30, 41, 82, 0.65);
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.2);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      border-color: rgba(186, 230, 253, 0.45);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.12);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      border-color: rgba(253, 224, 71, 0.45);
+    }
+
+    .btn.active-toggle {
+      background: linear-gradient(135deg, #059669, #0d9488);
+      border-color: #6ee7b7;
+      box-shadow: 0 0 18px rgba(52, 211, 153, 0.3);
+    }
+
+    /* Keyword Masking */
+    .kw {
+      color: #fde68a;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(251, 191, 36, 0.12);
+      border-bottom: 1px dashed rgba(251, 191, 36, 0.5);
+      transition: all 0.22s ease;
+      cursor: pointer;
+    }
+
+    body.mask-mode .kw:not(.revealed) {
+      color: transparent !important;
+      background: rgba(99, 102, 241, 0.34);
+      border: 1px dashed rgba(165, 180, 252, 0.68);
+      text-shadow: none;
+      user-select: none;
+    }
+
+    body.mask-mode .kw:not(.revealed):hover {
+      background: rgba(56, 189, 248, 0.38);
+    }
+
+    body.mask-mode .kw.revealed {
+      background: rgba(52, 211, 153, 0.2);
+      color: #6ee7b7;
+      border-bottom: 1px solid #34d399;
+    }
+
+    /* Sub Boxes & Lists */
+    .sub-box {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(148, 163, 255, 0.16);
+    }
+
+    .sub-title {
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 10px;
+      font-size: 1.02rem;
+    }
+
+    .study-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .study-list > li {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .study-list > li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      color: var(--accent-cyan);
+      font-size: 0.85rem;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.91rem;
+      min-width: 720px;
+    }
+
+    thead {
+      background: rgba(56, 189, 248, 0.14);
+    }
+
+    th, td {
+      padding: 13px 14px;
+      text-align: left;
+      border-bottom: 1px solid rgba(148, 163, 255, 0.14);
+      vertical-align: top;
+    }
+
+    th {
+      color: #bae6fd;
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tbody tr:hover {
+      background: rgba(56, 189, 248, 0.06);
+    }
+
+    /* Evaluation Grid */
+    .eval-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .eval-box {
+      padding: 18px;
+      border-radius: 14px;
+    }
+
+    .eval-balance {
+      background: rgba(56, 189, 248, 0.09);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .eval-sub {
+      background: rgba(244, 63, 94, 0.09);
+      border: 1px solid rgba(251, 113, 133, 0.35);
+    }
+
+    .eval-obj {
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.35);
+    }
+
+    .eval-heading {
+      font-size: 0.94rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .eval-balance .eval-heading { color: var(--accent-cyan); }
+    .eval-sub .eval-heading { color: var(--accent-rose); }
+    .eval-obj .eval-heading { color: var(--accent-violet); }
+
+    /* Treaty Staircase Visual */
+    .stair-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .stair-card {
+      padding: 16px;
+      border-radius: 14px;
+      background: linear-gradient(155deg, rgba(24, 34, 74, 0.8), rgba(45, 22, 68, 0.65));
+      border: 1px solid rgba(148, 163, 255, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .stair-step {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 28px;
+      margin-top: 12px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--accent-emerald), var(--accent-cyan), var(--accent-gold), var(--accent-rose));
+      border-radius: 4px;
+    }
+
+    .tl-item {
+      position: relative;
+      margin-bottom: 15px;
+      padding: 14px 18px;
+      background: rgba(15, 22, 48, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tl-item:hover {
+      transform: translateX(4px);
+      border-color: var(--accent-cyan);
+    }
+
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 19px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      border: 3px solid var(--bg-deep);
+      box-shadow: 0 0 12px var(--accent-gold);
+    }
+
+    .tl-year {
+      display: inline-block;
+      font-weight: 800;
+      font-size: 0.86rem;
+      color: var(--accent-gold);
+      background: rgba(251, 191, 36, 0.14);
+      padding: 3px 10px;
+      border-radius: 8px;
+      margin-bottom: 5px;
+    }
+
+    .tl-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-left: 8px;
+      text-transform: uppercase;
+    }
+
+    .tl-badge.win { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
+    .tl-badge.treaty { background: rgba(244, 63, 94, 0.22); color: #fda4af; }
+    .tl-badge.battle { background: rgba(56, 189, 248, 0.22); color: #bae6fd; }
+
+    /* Flashcards 3D */
+    .fc-container {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    .fc-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .fc-scene {
+      perspective: 1200px;
+      height: 350px;
+      cursor: pointer;
+      margin-bottom: 18px;
+    }
+
+    .fc-card {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .fc-card.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .fc-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border: 1px solid var(--border-glow);
+      box-shadow: var(--shadow);
+      overflow-y: auto;
+    }
+
+    .fc-front {
+      background: linear-gradient(145deg, rgba(20, 30, 70, 0.92), rgba(40, 22, 78, 0.88));
+    }
+
+    .fc-back {
+      background: linear-gradient(145deg, rgba(12, 42, 62, 0.94), rgba(22, 32, 68, 0.92));
+      transform: rotateY(180deg);
+    }
+
+    .fc-cat {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      margin-bottom: 12px;
+    }
+
+    .fc-question {
+      font-size: clamp(1.06rem, 2.4vw, 1.3rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.45;
+    }
+
+    .fc-answer {
+      font-size: 0.97rem;
+      color: #e2e8f0;
+      line-height: 1.65;
+    }
+
+    .fc-hint {
+      position: absolute;
+      bottom: 14px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .fc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* Quiz */
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .score-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #6ee7b7;
+      font-weight: 700;
+    }
+
+    .q-card {
+      background: rgba(13, 19, 42, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .q-text {
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+      color: #fff;
+    }
+
+    .q-options {
+      display: grid;
+      gap: 9px;
+    }
+
+    .q-opt {
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.94rem;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 255, 0.24);
+      background: rgba(30, 41, 82, 0.45);
+      color: var(--text-main);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .q-opt:hover:not(:disabled) {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.14);
+    }
+
+    .q-opt.correct {
+      background: rgba(16, 185, 129, 0.24);
+      border-color: var(--accent-emerald);
+      color: #d1fae5;
+      font-weight: 600;
+    }
+
+    .q-opt.wrong {
+      background: rgba(244, 63, 94, 0.24);
+      border-color: var(--accent-rose);
+      color: #ffe4e6;
+    }
+
+    .q-explain {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.1);
+      border-left: 3px solid var(--accent-cyan);
+      font-size: 0.9rem;
+      color: #e0f2fe;
+      display: none;
+    }
+
+    .q-explain.show {
+      display: block;
+    }
+
+    /* Essay Simulator */
+    .stage-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 20px;
+    }
+
+    .stage-btn {
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(30, 41, 82, 0.55);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .stage-btn.active, .stage-btn:hover {
+      color: #fff;
+      border-color: var(--accent-gold);
+      background: rgba(251, 191, 36, 0.18);
+    }
+
+    .essay-box {
+      background: rgba(10, 16, 38, 0.86);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .essay-step {
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed rgba(148, 163, 255, 0.2);
+    }
+
+    .essay-step:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .essay-step h4 {
+      color: var(--accent-gold);
+      margin-bottom: 6px;
+      font-size: 0.98rem;
+    }
+
+    .checklist {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(148, 163, 255, 0.18);
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .check-item input {
+      accent-color: var(--accent-emerald);
+      width: 16px;
+      height: 16px;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      margin-top: 32px;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 26px 16px 22px; }
+      .card { padding: 18px 15px; }
+      .nav-tabs { top: 6px; padding: 8px; }
+      .tab-btn { font-size: 0.82rem; padding: 8px 11px; }
+      .fc-scene { height: 400px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cosmos-canvas"></canvas>
+  <div class="nebula-layer"></div>
+
+  <div class="container">
+    <!-- HEADER -->
+    <header class="hero">
+      <div class="badge-top">✦ Ôn Thi Đại Học • Lịch Sử Việt Nam ✦</div>
+      <h1>CÂU 4.1. CUỘC KHÁNG CHIẾN CHỐNG PHÁP VÀ TRÁCH NHIỆM CỦA NHÀ NGUYỄN</h1>
+      <p style="color: var(--text-muted); max-width: 810px; margin: 0 auto;">
+        26 năm đầy biến động (<strong style="color:#fde68a;">1858 – 1884</strong>): chuyển biến từ tổ chức phòng ngự, phản công ban đầu sang từng bước hòa hoãn, thỏa hiệp qua <strong style="color:#fda4af;">4 bản Hiệp ước bất bình đẳng</strong> và đầu hàng hoàn toàn, đẩy Việt Nam thành nước <strong style="color:#bae6fd;">thuộc địa nửa phong kiến</strong>.
+      </p>
+      <div class="hero-meta">
+        <span class="meta-chip">⚔️ GĐ 1: 1858 – 1862</span>
+        <span class="meta-chip">⚔️ GĐ 2: 1867 – 1874</span>
+        <span class="meta-chip">⚔️ GĐ 3: 1882 – 1884</span>
+        <span class="meta-chip">📜 4 Hiệp ước: 1862 • 1874 • 1883 • 1884</span>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-tabs" aria-label="Chế độ học">
+      <button class="tab-btn active" data-tab="study">📖 Học bài &amp; Che từ khóa</button>
+      <button class="tab-btn" data-tab="visual">🪐 Trục sự kiện &amp; 4 Hiệp ước</button>
+      <button class="tab-btn" data-tab="flashcards">🃏 Flashcards 3D</button>
+      <button class="tab-btn" data-tab="quiz">📝 Trắc nghiệm (15 câu)</button>
+      <button class="tab-btn" data-tab="essay">🎯 Dàn ý Tự luận</button>
+    </nav>
+
+    <!-- ==================== TAB 1: HỌC BÀI ==================== -->
+    <section id="tab-study" class="tab-panel active">
+      <div class="study-toolbar">
+        <div class="toolbar-group">
+          <button id="toggleMaskBtn" class="btn btn-primary">👁️ Bật chế độ Che từ khóa</button>
+          <button id="revealAllBtn" class="btn">✨ Hiện lại tất cả</button>
+          <button id="hideAllBtn" class="btn">🔒 Che lại tất cả</button>
+        </div>
+        <span style="font-size:0.84rem; color: var(--text-muted);">
+          Mẹo: Bật chế độ che để luyện thuộc ngày tháng chính xác của 4 Hiệp ước và 2 trận Cầu Giấy.
+        </span>
+      </div>
+
+      <!-- Khái quát mở đầu -->
+      <div class="card">
+        <h2 class="card-title">🌌 Khái Quát Chung</h2>
+        <p>
+          Cuộc kháng chiến chống thực dân Pháp xâm lược của triều đình nhà Nguyễn kéo dài <span class="kw">26 năm (1858 – 1884)</span>, chuyển biến từ <span class="kw">tổ chức phòng ngự, phản công ban đầu</span> sang từng bước <span class="kw">hòa hoãn, thỏa hiệp</span> và cuối cùng là <span class="kw">đầu hàng hoàn toàn</span>, đẩy Việt Nam thành nước <span class="kw">thuộc địa nửa phong kiến</span>.
+        </p>
+      </div>
+
+      <!-- 1. Bối cảnh lịch sử -->
+      <div class="card">
+        <h2 class="card-title">
+          1. Bối cảnh lịch sử trước khi chiến tranh bùng nổ
+          <span class="pill-time">Giữa thế kỷ XIX</span>
+        </h2>
+        <ul class="study-list">
+          <li>
+            <strong>Âm mưu xâm lược của thực dân Pháp:</strong> Đến giữa thế kỷ XIX, <span class="kw">chủ nghĩa tư bản Pháp</span> phát triển mạnh mẽ, ráo riết tìm kiếm <span class="kw">thị trường, nguyên liệu và căn cứ thuộc địa ở Viễn Đông</span>. Pháp lợi dụng <span class="kw">chính sách cấm đạo Gia Tô</span> của nhà Nguyễn cùng <span class="kw">bản hiệp ước tương trợ cũ thời Nguyễn Ánh – Bá Đa Lộc</span> để lấy cớ <span class="kw">"bênh vực đạo"</span>, ép triều đình mở cửa giao thương và truyền giáo.
+          </li>
+          <li>
+            <strong>Khủng hoảng nội tại của triều đình nhà Nguyễn:</strong> Trước năm <span class="kw">1858</span>, kinh tế – xã hội Đại Nam rơi vào tình trạng lạc hậu, kiệt quệ và mất ổn định. Chính sách <span class="kw">"bế quan tỏa cảng"</span>, <span class="kw">độc tôn Nho giáo</span>, <span class="kw">cấm đạo khắt khe</span> cùng gánh nặng tô thuế, lao dịch làm lòng dân ly tán, bùng nổ hàng trăm cuộc khởi nghĩa nông dân (<span class="kw">khoảng 500 cuộc trong giai đoạn 1802 – 1855</span>). Quốc phòng suy yếu, vũ khí lạc hậu và triều đình thiếu nắm bắt tình hình thế giới.
+          </li>
+        </ul>
+      </div>
+
+      <!-- 2. Diễn biến qua 3 giai đoạn -->
+      <div class="card">
+        <h2 class="card-title">
+          2. Diễn biến cuộc kháng chiến qua các giai đoạn
+          <span class="pill-time pill-gold">1858 – 1884</span>
+        </h2>
+
+        <!-- Giai đoạn 1 -->
+        <div class="sub-box">
+          <div class="sub-title">🔹 Giai đoạn 1: Chiến sự tại Đà Nẵng và Nam Kỳ (1858 – 1862)</div>
+          <ul class="study-list">
+            <li>
+              <strong>Mặt trận Đà Nẵng (1858 – 1859):</strong> Rạng sáng ngày <span class="kw">01/9/1858</span>, liên quân <span class="kw">Pháp – Tây Ban Nha</span> nổ súng tấn công <span class="kw">bán đảo Sơn Trà (Đà Nẵng)</span>, chiếm hai đồn <span class="kw">Điện Hải và An Hải</span>. Triều đình cử Tổng chỉ huy <span class="kw">Nguyễn Tri Phương</span> vào lập phòng tuyến, cùng nhân dân thực hiện kế sách <span class="kw">"vườn không nhà trống"</span>. Sau <span class="kw">5 tháng</span> bị cầm chân và chịu nhiều thương vong do bệnh tật, kế hoạch <span class="kw">"đánh nhanh thắng nhanh"</span> của Pháp hoàn toàn phá sản.
+            </li>
+            <li>
+              <strong>Mặt trận Gia Định và 3 tỉnh miền Đông (1859 – 1862):</strong> Đầu tháng <span class="kw">2/1859</span>, Pháp rút đại bộ phận quân vào Nam Kỳ đánh chiếm thành <span class="kw">Gia Định</span>. Ngày <span class="kw">24/2/1861</span>, sau khi tăng viện binh, Pháp tấn công <span class="kw">Đại đồn Kỳ Hòa</span> (Nguyễn Tri Phương bị thương, đại đồn thất thủ), rồi lần lượt chiếm <span class="kw">Định Tường (4/1861)</span>, <span class="kw">Biên Hòa (12/1861)</span> và <span class="kw">Vĩnh Long (3/1862)</span>.
+            </li>
+            <li>
+              <strong>Hiệp ước Nhâm Tuất (<span class="kw">05/6/1862</span>):</strong> Triều đình Huế cử <span class="kw">Phan Thanh Giản và Lâm Duy Hiệp</span> ký Hiệp ước gồm <span class="kw">12 điều khoản</span>: nhượng <span class="kw">3 tỉnh miền Đông Nam Kỳ (Gia Định, Định Tường, Biên Hòa)</span> cùng <span class="kw">đảo Côn Lôn</span>; bồi thường chiến phí <span class="kw">280–288 vạn lạng bạc</span>; mở <span class="kw">3 cửa biển (Đà Nẵng, Ba Lạt, Quảng Yên)</span> thông thương; cho phép tự do truyền đạo và giải tán các phong trào chống Pháp ở Nam Kỳ.
+            </li>
+            <li>
+              <strong>Phong trào kháng chiến của nhân dân:</strong> Bất chấp sự thỏa hiệp của triều đình, nhân dân cùng văn thân, sĩ phu và quan lại chủ chiến (<span class="kw">Trương Định, Nguyễn Trung Trực, Phan Tam, Phan Ngũ, Lê Đình Lý, Phạm Văn Nghị...</span>) tự vũ trang nổi dậy chiến đấu quyết liệt, vừa chống Pháp vừa phản đối lệnh bãi binh của triều đình.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Giai đoạn 2 -->
+        <div class="sub-box">
+          <div class="sub-title">🔹 Giai đoạn 2: Mất 3 tỉnh miền Tây Nam Kỳ và Bắc Kỳ lần thứ nhất (1867 – 1874)</div>
+          <ul class="study-list">
+            <li>
+              <strong>Mất 3 tỉnh miền Tây Nam Kỳ (<span class="kw">6/1867</span>):</strong> Triều đình Huế nuôi ảo tưởng thương thuyết ngoại giao để chuộc lại 3 tỉnh miền Đông. Tháng <span class="kw">6/1867</span>, Pháp đưa quân ép Kinh lược sứ <span class="kw">Phan Thanh Giản</span> nộp thành <span class="kw">Vĩnh Long</span> và khuyên tổng đốc <span class="kw">An Giang, Hà Tiên</span> làm theo. Chỉ trong <span class="kw">4 ngày</span>, Pháp chiếm gọn 3 tỉnh miền Tây mà <span class="kw">không tốn một viên đạn</span>; Phan Thanh Giản tuyệt vọng <span class="kw">uống thuốc độc tự sát</span>.
+            </li>
+            <li>
+              <strong>Pháp đánh Bắc Kỳ lần thứ nhất (1873 – 1874):</strong> Cuối năm <span class="kw">1873</span>, lấy cớ giải quyết vụ tên lái buôn <span class="kw">Dupuis</span>, Pháp cử <span class="kw">Francis Garnier</span> đem quân ra Bắc. Ngày <span class="kw">20/11/1873</span>, Pháp nổ súng chiếm <span class="kw">thành Hà Nội lần thứ nhất</span>; Tổng đốc <span class="kw">Nguyễn Tri Phương</span> bị thương nặng, từ chối chữa trị và <span class="kw">nhịn ăn tuẫn tiết</span>. Ngày <span class="kw">21/12/1873</span>, quân triều đình phối hợp <span class="kw">quân Cờ đen của Lưu Vĩnh Phúc</span> phục kích tại <span class="kw">Cầu Giấy</span>, tiêu diệt Francis Garnier.
+            </li>
+            <li>
+              <strong>Hiệp ước Giáp Tuất (<span class="kw">15/3/1874</span>):</strong> Giữa lúc khí thế kháng chiến ở Bắc Kỳ lên cao, triều đình vội vã ký Hiệp ước Giáp Tuất (<span class="kw">22 điều khoản</span>), rút quân khỏi Bắc Kỳ, chính thức thừa nhận chủ quyền Pháp trên <span class="kw">toàn bộ 6 tỉnh Nam Kỳ</span>; mở cảng <span class="kw">Quy Nhơn, Hải Phòng, sông Nhị Hà</span> và cho Pháp đặt lãnh sự kèm quân đội tại <span class="kw">Hà Nội, Hải Phòng, Huế</span>. Việt Nam thực chất trở thành <span class="kw">đất bảo hộ</span>, lệ thuộc hoàn toàn vào Pháp về đối nội và đối ngoại.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Giai đoạn 3 -->
+        <div class="sub-box">
+          <div class="sub-title" style="color: var(--accent-rose);">🔹 Giai đoạn 3: Pháp đánh Bắc Kỳ lần thứ hai và sụp đổ hoàn toàn (1882 – 1884)</div>
+          <ul class="study-list">
+            <li>
+              <strong>Pháp đánh Bắc Kỳ lần thứ hai (1882 – 1883):</strong> Ngày <span class="kw">15/4/1882</span>, <span class="kw">Henri Rivière</span> tấn công chiếm <span class="kw">thành Hà Nội lần thứ hai</span>; Tổng đốc <span class="kw">Hoàng Diệu</span> chiến đấu anh dũng rồi <span class="kw">thắt cổ tự tử</span> để giữ trọn khí tiết. Tháng <span class="kw">3/1883</span>, Pháp chiếm tiếp <span class="kw">Hòn Gai, Quảng Yên và Nam Định</span>. Ngày <span class="kw">19/5/1883</span>, quân ta và quân Cờ đen lập nên <span class="kw">chiến thắng Cầu Giấy lần thứ hai</span>, tiêu diệt Henri Rivière.
+            </li>
+            <li>
+              <strong>Tấn công Thuận An và hai bản Hiệp ước đầu hàng (1883 – 1884):</strong> Ngày <span class="kw">17/7/1883</span>, vua <span class="kw">Tự Đức qua đời</span> khiến triều đình rơi vào khủng hoảng tranh giành kế vị. Ngày <span class="kw">18/8/1883</span>, hạm đội Pháp tấn công <span class="kw">cửa biển Thuận An</span>, uy hiếp trực tiếp kinh thành Huế. Vua <span class="kw">Hiệp Hòa</span> chấp nhận ký <span class="kw">Hiệp ước Hác-măng (25/8/1883)</span> chia Việt Nam thành <span class="kw">3 kỳ</span> (Nam Kỳ thuộc địa, Bắc Kỳ bảo hộ, Trung Kỳ tự trị danh nghĩa), đặt <span class="kw">Tòa Khâm sứ tại Huế</span>. Ngày <span class="kw">06/6/1884</span>, <span class="kw">Hiệp ước Patơnốt</span> được ký dựa trên nội dung cơ bản của Hác-măng (chỉ nhập lại <span class="kw">Bình Thuận và Thanh – Nghệ – Tĩnh</span> vào Trung Kỳ), chính thức chấm dứt vai trò vương triều độc lập nhà Nguyễn và biến Việt Nam thành nước <span class="kw">thuộc địa nửa phong kiến</span>.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 3. Bảng 4 bản Hiệp ước -->
+      <div class="card">
+        <h2 class="card-title">
+          3. Bảng hệ thống 4 bản Hiệp ước triều Nguyễn ký với Pháp
+          <span class="pill-time pill-rose">1862 – 1884</span>
+        </h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Hiệp ước</th>
+                <th>Thời gian ký</th>
+                <th>Nội dung chính</th>
+                <th>Hệ quả lịch sử</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Hiệp ước Nhâm Tuất</strong></td>
+                <td><span class="kw">05/6/1862</span></td>
+                <td>Nhượng 3 tỉnh miền Đông Nam Kỳ (<span class="kw">Gia Định, Định Tường, Biên Hòa</span>) và <span class="kw">đảo Côn Lôn</span>; bồi thường <span class="kw">280–288 vạn lạng bạc</span>; mở 3 cửa biển (<span class="kw">Đà Nẵng, Ba Lạt, Quảng Yên</span>); tự do truyền đạo.</td>
+                <td>Bước đầu thỏa hiệp của triều đình Huế, mất một phần lãnh thổ Nam Kỳ.</td>
+              </tr>
+              <tr>
+                <td><strong>Hiệp ước Giáp Tuất</strong></td>
+                <td><span class="kw">15/3/1874</span></td>
+                <td>Thừa nhận chủ quyền Pháp trên toàn bộ <span class="kw">6 tỉnh Nam Kỳ</span>; mở cảng <span class="kw">Quy Nhơn, Hải Phòng, sông Nhị Hà</span>; đặt lãnh sự &amp; quân đội tại <span class="kw">Hà Nội, Hải Phòng, Huế</span>.</td>
+                <td>Việt Nam thực chất thành đất bảo hộ, lệ thuộc Pháp về đối nội và đối ngoại.</td>
+              </tr>
+              <tr>
+                <td><strong>Hiệp ước Hác-măng</strong></td>
+                <td><span class="kw">25/8/1883</span></td>
+                <td>Chia Việt Nam thành <span class="kw">3 kỳ</span> (Nam Kỳ thuộc địa, Bắc Kỳ bảo hộ, Trung Kỳ tự trị danh nghĩa); đặt <span class="kw">Tòa Khâm sứ tại Huế</span>; giao toàn quyền kinh tế, chính trị, quân sự, ngoại giao cho Pháp.</td>
+                <td>Triều đình Huế chỉ còn quyền lực danh nghĩa tại Trung Kỳ.</td>
+              </tr>
+              <tr>
+                <td><strong>Hiệp ước Patơnốt</strong></td>
+                <td><span class="kw">06/6/1884</span></td>
+                <td>Giữ nguyên nội dung cơ bản của Hác-măng, điều chỉnh nhập lại <span class="kw">Bình Thuận và Thanh – Nghệ – Tĩnh</span> vào Trung Kỳ.</td>
+                <td>Chính thức chấm dứt vương triều độc lập nhà Nguyễn; Việt Nam thành nước <span class="kw">thuộc địa nửa phong kiến</span>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 4. Đánh giá thái độ, nguyên nhân & trách nhiệm -->
+      <div class="card">
+        <h2 class="card-title">4. Đánh giá thái độ, nguyên nhân thất bại và trách nhiệm lịch sử</h2>
+        <div class="eval-grid">
+          <div class="eval-box eval-balance">
+            <div class="eval-heading">⚖️ Thái độ: Vừa kháng chiến vừa đầu hàng</div>
+            <p style="font-size:0.93rem;">
+              Không thể quy kết một chiều rằng nhà Nguyễn đầu hàng ngay từ đầu đến cuối. Trước khi ký cả 4 bản hiệp ước, triều đình đều có tổ chức đánh giặc (thành công ở <span class="kw">Đà Nẵng</span>; có kháng cự ở <span class="kw">Gia Định</span> và <span class="kw">hai lần Bắc Kỳ</span> dù thất bại), <span class="kw">ngoại trừ lần mất 3 tỉnh miền Tây năm 1867</span>. Ngay cả sau Hiệp ước 1884, phái chủ chiến do <span class="kw">Tôn Thất Thuyết</span> đứng đầu vẫn đưa <span class="kw">vua Hàm Nghi xuất bôn</span>, hạ <span class="kw">Chiếu Cần Vương (1885 – 1896)</span> để đánh giặc đến cùng.
+            </p>
+          </div>
+
+          <div class="eval-box eval-sub">
+            <div class="eval-heading">🔴 Nguyên nhân chủ quan (Trách nhiệm chính)</div>
+            <p style="font-size:0.93rem;">
+              Triều đình Huế không có <span class="kw">đường lối kháng chiến đúng đắn, nhất quán</span>; bị chi phối bởi tư tưởng sợ địch và chiến thuật phòng ngự bị động (<span class="kw">"án binh bất động", "thủ hiểm"</span>), bỏ lỡ nhiều thời cơ phản công. Đặc biệt, triều đình <span class="kw">xa rời nhân dân</span>, không phát động chiến tranh toàn dân mà còn <span class="kw">giải tán, ngăn trở các đội dân binh</span>; khước từ <span class="kw">các đề nghị canh tân</span> và chìm trong ảo tưởng thương thuyết cầu hòa. Do đó, nhà Nguyễn phải chịu <span class="kw">trách nhiệm chính với tư cách một nhà nước</span> trong việc để mất nước.
+            </p>
+          </div>
+
+          <div class="eval-box eval-obj">
+            <div class="eval-heading">🟣 Nguyên nhân khách quan</div>
+            <p style="font-size:0.93rem;">
+              Kẻ thù xâm lược là một <span class="kw">đế quốc tư bản phương Tây</span> có ưu thế vượt trội về <span class="kw">tiềm lực kinh tế, trình độ kỹ thuật và trang bị vũ khí hiện đại</span> so với chế độ phong kiến đang khủng hoảng ở phương Đông.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: TRỤC SỰ KIỆN & 4 HIỆP ƯỚC ==================== -->
+    <section id="tab-visual" class="tab-panel">
+      <!-- Bậc thang 4 bản hiệp ước -->
+      <div class="card">
+        <h2 class="card-title">📉 Nấc Thang Mất Nước Qua 4 Bản Hiệp Ước (1862 → 1884)</h2>
+        <div class="stair-grid">
+          <div class="stair-card" style="border-color: rgba(251, 191, 36, 0.45);">
+            <span class="stair-step" style="background:rgba(251,191,36,0.18); color:#fde68a;">Bước 1 • 05/6/1862</span>
+            <h3 style="color:#fff; font-size:1.05rem;">Hiệp ước Nhâm Tuất (12 điều)</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Mất <strong>3 tỉnh miền Đông Nam Kỳ</strong> + đảo Côn Lôn; bồi thường 280–288 vạn lạng bạc; mở 3 cửa biển; tự do truyền đạo.</p>
+          </div>
+          <div class="stair-card" style="border-color: rgba(56, 189, 248, 0.45);">
+            <span class="stair-step" style="background:rgba(56,189,248,0.18); color:#bae6fd;">Bước 2 • 15/3/1874</span>
+            <h3 style="color:#fff; font-size:1.05rem;">Hiệp ước Giáp Tuất (22 điều)</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Thừa nhận chủ quyền Pháp toàn bộ <strong>6 tỉnh Nam Kỳ</strong>; mở Quy Nhơn, Hải Phòng, sông Nhị Hà → thực chất thành <strong>đất bảo hộ</strong>.</p>
+          </div>
+          <div class="stair-card" style="border-color: rgba(167, 139, 250, 0.45);">
+            <span class="stair-step" style="background:rgba(167,139,250,0.2); color:#ddd6fe;">Bước 3 • 25/8/1883</span>
+            <h3 style="color:#fff; font-size:1.05rem;">Hiệp ước Hác-măng</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Chia <strong>3 kỳ</strong> (Nam Kỳ thuộc địa, Bắc Kỳ bảo hộ, Trung Kỳ tự trị danh nghĩa); đặt Tòa Khâm sứ tại Huế → chỉ còn <strong>quyền lực danh nghĩa</strong>.</p>
+          </div>
+          <div class="stair-card" style="border-color: rgba(251, 113, 133, 0.55);">
+            <span class="stair-step" style="background:rgba(251,113,133,0.2); color:#fecdd3;">Bước 4 • 06/6/1884</span>
+            <h3 style="color:#fff; font-size:1.05rem;">Hiệp ước Patơnốt</h3>
+            <p style="font-size:0.88rem; color:var(--text-muted);">Giữ khung Hác-măng, trả lại <strong>Bình Thuận &amp; Thanh – Nghệ – Tĩnh</strong> cho Trung Kỳ → chấm dứt độc lập, thành <strong>thuộc địa nửa phong kiến</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- So sánh 2 lần đánh Bắc Kỳ & 2 trận Cầu Giấy -->
+      <div class="card">
+        <h2 class="card-title">⚔️ So Sánh Nhanh: Pháp Đánh Bắc Kỳ Lần 1 vs. Lần 2 (Tránh nhầm tên &amp; ngày!)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí</th>
+                <th>Bắc Kỳ lần 1 (1873 – 1874)</th>
+                <th>Bắc Kỳ lần 2 (1882 – 1883)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Tướng chỉ huy Pháp</strong></td>
+                <td><strong>Francis Garnier</strong> (lấy cớ vụ lái buôn Dupuis)</td>
+                <td><strong>Henri Rivière</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Ngày chiếm thành Hà Nội</strong></td>
+                <td><strong>20/11/1873</strong></td>
+                <td><strong>15/4/1882</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Tổng đốc Hà Nội hy sinh</strong></td>
+                <td><strong>Nguyễn Tri Phương</strong> (bị thương nặng, từ chối chữa trị, nhịn ăn tuẫn tiết)</td>
+                <td><strong>Hoàng Diệu</strong> (chiến đấu anh dũng, thắt cổ tự tử giữ trọn khí tiết)</td>
+              </tr>
+              <tr>
+                <td><strong>Chiến thắng Cầu Giấy</strong></td>
+                <td><strong>21/12/1873</strong> — Quân triều đình + Quân Cờ đen Lưu Vĩnh Phúc diệt <strong>Francis Garnier</strong></td>
+                <td><strong>19/5/1883</strong> — Quân ta + Quân Cờ đen diệt <strong>Henri Rivière</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Hiệp ước ký sau đó</strong></td>
+                <td><strong>Hiệp ước Giáp Tuất (15/3/1874)</strong></td>
+                <td><strong>Hiệp ước Hác-măng (25/8/1883)</strong> &amp; <strong>Patơnốt (06/6/1884)</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Timeline chi tiết 1858 - 1885 -->
+      <div class="card">
+        <h2 class="card-title">🪐 Trục Thời Gian Chi Tiết (1858 – 1885)</h2>
+        <div class="timeline" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: FLASHCARDS ==================== -->
+    <section id="tab-flashcards" class="tab-panel">
+      <div class="card">
+        <div class="fc-container">
+          <div class="fc-meta">
+            <span id="fc-counter">Thẻ 1 / 18</span>
+            <span id="fc-mastered" style="color: var(--accent-emerald); font-weight: 700;">Đã thuộc: 0 / 18</span>
+          </div>
+
+          <div class="fc-scene" id="fc-scene">
+            <div class="fc-card" id="fc-card">
+              <div class="fc-face fc-front">
+                <div class="fc-cat" id="fc-cat"></div>
+                <div class="fc-question" id="fc-question"></div>
+                <div class="fc-hint">👆 Bấm vào thẻ (hoặc phím Space) để lật xem đáp án</div>
+              </div>
+              <div class="fc-face fc-back">
+                <div class="fc-cat">Đáp án chuẩn ôn thi</div>
+                <div class="fc-answer" id="fc-answer"></div>
+                <div class="fc-hint">👆 Bấm để quay lại mặt trước</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="fc-controls">
+            <button class="btn" id="fc-prev">⬅️ Thẻ trước</button>
+            <button class="btn btn-primary" id="fc-flip">🔄 Lật thẻ</button>
+            <button class="btn" id="fc-mark" style="border-color: var(--accent-emerald); color: #6ee7b7;">✅ Đánh dấu đã thuộc</button>
+            <button class="btn" id="fc-next">Thẻ tiếp ➡️</button>
+            <button class="btn btn-gold" id="fc-shuffle">🔀 Xáo trộn</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: TRẮC NGHIỆM ==================== -->
+    <section id="tab-quiz" class="tab-panel">
+      <div class="card">
+        <div class="quiz-header">
+          <div>
+            <h2 class="card-title" style="margin-bottom:4px;">📝 Trắc Nghiệm Kiểm Tra Nhanh (15 Câu)</h2>
+            <p style="font-size:0.88rem; color: var(--text-muted);">Tập trung vào ngày tháng 3 giai đoạn, chi tiết 4 Hiệp ước và đánh giá trách nhiệm nhà Nguyễn.</p>
+          </div>
+          <div class="toolbar-group">
+            <span class="score-pill" id="quiz-score">Điểm: 0 / 15</span>
+            <button class="btn btn-gold" id="quiz-reset">🔄 Làm lại &amp; Xáo trộn</button>
+          </div>
+        </div>
+        <div id="quiz-container"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: DÀN Ý TỰ LUẬN ==================== -->
+    <section id="tab-essay" class="tab-panel">
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <div>
+            <h2 class="card-title" style="margin-bottom:4px;">🎯 Luyện Dàn Ý Tự Luận — Câu 4.1</h2>
+            <p style="font-size:0.9rem; color: var(--text-muted);">
+              Chọn ôn toàn bộ Câu 4.1 hoặc bốc thăm từng trọng tâm (Bối cảnh, Diễn biến 3 giai đoạn, 4 Hiệp ước, Trách nhiệm nhà Nguyễn).
+            </p>
+          </div>
+          <button class="btn btn-primary" id="random-stage-btn">🎲 Bốc thăm ngẫu nhiên 1 đề</button>
+        </div>
+
+        <div class="stage-pills" id="stage-pills"></div>
+        <div class="essay-box" id="essay-output"></div>
+      </div>
+    </section>
+
+    <p class="footer-note">✦ Chúc bạn ôn tập Câu 4.1 thật chắc và chinh phục điểm cao! ✦</p>
+  </div>
+
+  <script>
+    /* ======================================================
+       1. COSMOS STARFIELD CANVAS
+    ====================================================== */
+    (function initCosmos() {
+      const canvas = document.getElementById("cosmos-canvas");
+      const ctx = canvas.getContext("2d");
+      let width, height, stars = [], shootingStars = [];
+
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(220, Math.floor((width * height) / 7000));
+        stars = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: Math.random() * 1.6 + 0.3,
+          alpha: Math.random() * 0.8 + 0.2,
+          delta: (Math.random() * 0.015 + 0.004) * (Math.random() < 0.5 ? 1 : -1),
+          hue: Math.random() < 0.2 ? "#fde68a" : (Math.random() < 0.5 ? "#bae6fd" : "#ffffff")
+        }));
+      }
+
+      function spawnShootingStar() {
+        if (Math.random() < 0.007 && shootingStars.length < 2) {
+          shootingStars.push({
+            x: Math.random() * width * 0.85,
+            y: Math.random() * height * 0.35,
+            vx: 6 + Math.random() * 4,
+            vy: 3 + Math.random() * 2.5,
+            life: 1
+          });
+        }
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        for (const s of stars) {
+          s.alpha += s.delta;
+          if (s.alpha <= 0.15 || s.alpha >= 1) s.delta *= -1;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = s.hue;
+          ctx.globalAlpha = s.alpha;
+          ctx.fill();
+        }
+
+        spawnShootingStar();
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const st = shootingStars[i];
+          const grad = ctx.createLinearGradient(st.x, st.y, st.x - st.vx * 8, st.y - st.vy * 8);
+          grad.addColorStop(0, `rgba(255,255,255,${st.life})`);
+          grad.addColorStop(1, "rgba(56,189,248,0)");
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(st.x, st.y);
+          ctx.lineTo(st.x - st.vx * 8, st.y - st.vy * 8);
+          ctx.stroke();
+
+          st.x += st.vx;
+          st.y += st.vy;
+          st.life -= 0.02;
+          if (st.life <= 0) shootingStars.splice(i, 1);
+        }
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener("resize", resize);
+      resize();
+      draw();
+    })();
+
+    /* ======================================================
+       2. TAB SWITCHING & KEYWORD MASKING
+    ====================================================== */
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    const toggleMaskBtn = document.getElementById("toggleMaskBtn");
+    const revealAllBtn = document.getElementById("revealAllBtn");
+    const hideAllBtn = document.getElementById("hideAllBtn");
+    const keywords = document.querySelectorAll(".kw");
+
+    toggleMaskBtn.addEventListener("click", () => {
+      const isMask = document.body.classList.toggle("mask-mode");
+      toggleMaskBtn.classList.toggle("active-toggle", isMask);
+      toggleMaskBtn.textContent = isMask ? "🙈 Đang bật Che từ khóa (Tắt)" : "👁️ Bật chế độ Che từ khóa";
+      if (!isMask) keywords.forEach(k => k.classList.remove("revealed"));
+    });
+
+    keywords.forEach(kw => {
+      kw.addEventListener("click", () => {
+        if (document.body.classList.contains("mask-mode")) {
+          kw.classList.toggle("revealed");
+        }
+      });
+    });
+
+    revealAllBtn.addEventListener("click", () => {
+      keywords.forEach(k => k.classList.add("revealed"));
+    });
+
+    hideAllBtn.addEventListener("click", () => {
+      if (!document.body.classList.contains("mask-mode")) {
+        document.body.classList.add("mask-mode");
+        toggleMaskBtn.classList.add("active-toggle");
+        toggleMaskBtn.textContent = "🙈 Đang bật Che từ khóa (Tắt)";
+      }
+      keywords.forEach(k => k.classList.remove("revealed"));
+    });
+
+    /* ======================================================
+       3. TIMELINE RENDER
+    ====================================================== */
+    const timelineData = [
+      { year: "01/9/1858", type: "win", badge: "Mở màn • Đà Nẵng", title: "Liên quân Pháp – Tây Ban Nha nổ súng bán đảo Sơn Trà", desc: "Chiếm đồn Điện Hải, An Hải. Nguyễn Tri Phương lập phòng tuyến, cùng nhân dân thực hiện 'vườn không nhà trống', cầm chân 5 tháng làm phá sản 'đánh nhanh thắng nhanh'." },
+      { year: "2/1859 – 3/1862", type: "battle", badge: "Nam Kỳ", title: "Chiếm Gia Định, Đại đồn Kỳ Hòa (24/2/1861) và 3 tỉnh miền Đông", desc: "Đầu 2/1859 đánh Gia Định; 24/2/1861 Đại đồn Kỳ Hòa thất thủ (Nguyễn Tri Phương bị thương); Pháp chiếm Định Tường (4/1861), Biên Hòa (12/1861), Vĩnh Long (3/1862)." },
+      { year: "05/6/1862", type: "treaty", badge: "Hiệp ước 1", title: "Hiệp ước Nhâm Tuất (12 điều khoản)", desc: "Phan Thanh Giản & Lâm Duy Hiệp ký: nhượng 3 tỉnh miền Đông Nam Kỳ + đảo Côn Lôn, bồi thường 280–288 vạn lạng bạc, mở 3 cửa biển (Đà Nẵng, Ba Lạt, Quảng Yên), tự do truyền đạo. Nhân dân (Trương Định, Nguyễn Trung Trực...) tiếp tục kháng chiến." },
+      { year: "6/1867", type: "battle", badge: "3 tỉnh miền Tây", title: "Pháp chiếm gọn 3 tỉnh miền Tây trong 4 ngày không tốn 1 viên đạn", desc: "Ép Kinh lược sứ Phan Thanh Giản nộp thành Vĩnh Long và khuyên tổng đốc An Giang, Hà Tiên làm theo. Phan Thanh Giản tuyệt vọng uống thuốc độc tự sát." },
+      { year: "20/11/1873", type: "battle", badge: "Bắc Kỳ lần 1", title: "Francis Garnier chiếm thành Hà Nội lần thứ nhất", desc: "Lấy cớ vụ lái buôn Dupuis. Tổng đốc Nguyễn Tri Phương bị thương nặng, từ chối chữa trị và nhịn ăn tuẫn tiết." },
+      { year: "21/12/1873", type: "win", badge: "Chiến thắng", title: "Chiến thắng Cầu Giấy lần thứ nhất", desc: "Quân triều đình phối hợp quân Cờ đen của Lưu Vĩnh Phúc phục kích tại Cầu Giấy, tiêu diệt Francis Garnier." },
+      { year: "15/3/1874", type: "treaty", badge: "Hiệp ước 2", title: "Hiệp ước Giáp Tuất (22 điều khoản)", desc: "Rút quân khỏi Bắc Kỳ,
